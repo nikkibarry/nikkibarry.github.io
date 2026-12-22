@@ -37,7 +37,7 @@ The site is being built in steps, tracked in the "Personal site" GitHub project.
 - [x] Content data: experience, skills, education and profile data files
 - [x] Date helpers: locale-aware month and badge validity formatting, weekly rebuild
 - [x] Credly sync: `npm run sync:credly` fetches badge data and images
-- [ ] Layout, theme and styles
+- [x] Layout, theme and styles: Catppuccin dark and light themes, base layout
 - [ ] Components and page
 - [ ] Page tests
 - [ ] SEO and assets
@@ -45,3 +45,8 @@ The site is being built in steps, tracked in the "Personal site" GitHub project.
 - [ ] Verification
 - [ ] Release
 - [ ] Follow-up: light/dark toggle
+
+## Credits
+
+- Colors: [Catppuccin](https://github.com/catppuccin/catppuccin) Macchiato and Latte palettes (MIT License, Copyright (c) 2021 Catppuccin), with a pink accent.
+- Built with [Astro](https://astro.build).
