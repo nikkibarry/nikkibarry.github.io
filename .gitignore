@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # vscode folder
 .vscode/
+
+# Kiro specs and local config
+.kiro/
