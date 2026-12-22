@@ -1,5 +1,5 @@
 {
-  "name": "astro-scaffold",
+  "name": "personal-site",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -11,15 +11,18 @@
     "preview": "astro preview",
     "astro": "astro",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "sync:credly": "tsx scripts/sync-credly.ts"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.5.2"
   },
   "overrides": {
     "css-what": "^8.1.0"
   },
   "devDependencies": {
+    "tsx": "^4.23.16",
     "vitest": "^5.1.2"
   }
 }
