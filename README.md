@@ -35,7 +35,7 @@ The site is being built in steps, tracked in the "Personal site" GitHub project.
 
 - [x] Project setup: package name, sitemap integration, `tsx` for scripts
 - [x] Content data: experience, skills, education and profile data files
-- [ ] Date helpers
+- [x] Date helpers: month and badge validity formatting
 - [ ] Credly sync
 - [ ] Layout, theme and styles
 - [ ] Components and page
