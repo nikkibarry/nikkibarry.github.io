@@ -34,7 +34,7 @@ Work happens one step at a time, one GitHub issue per step:
 The site is being built in steps, tracked in the "Personal site" GitHub project.
 
 - [x] Project setup: package name, sitemap integration, `tsx` for scripts
-- [ ] Content data
+- [x] Content data: experience, skills, education and profile data files
 - [ ] Date helpers
 - [ ] Credly sync
 - [ ] Layout, theme and styles
