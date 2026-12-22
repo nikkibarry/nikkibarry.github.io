@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "id": "a031a4cc-7318-462e-aca8-f96a0a636cde",
+      "expires_at_date": "2027-08-19",
+      "badge_template": {
+        "name": "AWS Certified Cloud Practitioner",
+        "image_url": "https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
+      }
+    },
+    {
+      "id": "43bf33c9-633e-4bba-b85d-42337c778c36",
+      "expires_at_date": "2027-08-19",
+      "badge_template": {
+        "name": "AWS Certified Solutions Architect – Associate",
+        "image_url": "https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png"
+      }
+    },
+    {
+      "id": "9c85fdf4-72aa-4c4b-8c15-d798b428da68",
+      "expires_at_date": "2026-02-02",
+      "badge_template": {
+        "name": "Authorized Instructor",
+        "image_url": "https://images.credly.com/images/df83f35a-8628-4baa-8a30-f5c03b3b53cf/image.png"
+      }
+    },
+    {
+      "id": "1bb97d05-86d9-4f24-9c53-d3c62ab3aed3",
+      "expires_at_date": null,
+      "badge_template": {
+        "name": "[PCEP-30-02] PCEP™ – Certified Entry-Level Python Programmer",
+        "image_url": "https://images.credly.com/images/b790eb12-ecb3-4b94-89be-61aa40c92e7c/image.png"
+      }
+    },
+    {
+      "id": "f6dcd00e-c41d-4676-944a-706726cb3619",
+      "expires_at_date": null,
+      "badge_template": {
+        "name": "AWS Cloud Quest: Security - Training Badge",
+        "image_url": "https://images.credly.com/images/ea344df5-1074-410e-b359-ded4ea3574a7/blob"
+      }
+    },
+    {
+      "id": "bd6f9266-7588-4ef8-8e6e-d3026c91b80b",
+      "expires_at_date": null,
+      "badge_template": {
+        "name": "AWS SimuLearn - AI Practitioner - Training Badge",
+        "image_url": "https://images.credly.com/images/198ccc47-6b2f-45c1-bff0-80b2c980ea40/blob"
+      }
+    }
+  ]
+}

@@ -15,7 +15,7 @@ Run these from the project root. Node 22.23.4 or newer is required.
 | `npm run build` | Build the site into `dist/` |
 | `npm run preview` | Preview the built site |
 | `npm test` | Run the Vitest tests |
-| `npm run sync:credly` | Refresh badge data and images from Credly (added with the Credly sync step) |
+| `npm run sync:credly` | Refresh badge data and images from Credly |
 
 ## Deployment
 
@@ -36,7 +36,7 @@ The site is being built in steps, tracked in the "Personal site" GitHub project.
 - [x] Project setup: package name, sitemap integration, `tsx` for scripts
 - [x] Content data: experience, skills, education and profile data files
 - [x] Date helpers: locale-aware month and badge validity formatting, weekly rebuild
-- [ ] Credly sync
+- [x] Credly sync: `npm run sync:credly` fetches badge data and images
 - [ ] Layout, theme and styles
 - [ ] Components and page
 - [ ] Page tests
