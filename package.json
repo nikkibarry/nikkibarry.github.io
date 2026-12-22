@@ -9,12 +9,17 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "astro": "^7.5.2"
   },
   "overrides": {
     "css-what": "^8.1.0"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
   }
 }
