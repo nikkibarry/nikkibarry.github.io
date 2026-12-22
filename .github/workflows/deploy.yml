@@ -3,6 +3,9 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [mainline]
+  schedule:
+    # Weekly rebuild so badge validity text ("Valid until" / "Expired") stays current.
+    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 permissions:
