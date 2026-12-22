@@ -19,7 +19,7 @@ Run these from the project root. Node 22.23.4 or newer is required.
 
 ## Deployment
 
-Pushing to `mainline` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages. Pull requests run `.github/workflows/ci.yml` (tests and build).
+Pushing to `mainline` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages. The site is also rebuilt every Monday at 06:00 UTC, because badge "Valid until" and "Expired" text is worked out at build time. Pull requests run `.github/workflows/ci.yml` (tests and build).
 
 ## Workflow
 
@@ -35,7 +35,7 @@ The site is being built in steps, tracked in the "Personal site" GitHub project.
 
 - [x] Project setup: package name, sitemap integration, `tsx` for scripts
 - [x] Content data: experience, skills, education and profile data files
-- [ ] Date helpers
+- [x] Date helpers: locale-aware month and badge validity formatting, weekly rebuild
 - [ ] Credly sync
 - [ ] Layout, theme and styles
 - [ ] Components and page
